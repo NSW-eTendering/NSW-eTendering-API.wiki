@@ -1,0 +1,1 @@
+Requests are automatically limited by IP address.  If too many requests are received in a short period of time, that IP will for a short time receive a "You have made too many requests" message.  This time may change without notice based on system load.
