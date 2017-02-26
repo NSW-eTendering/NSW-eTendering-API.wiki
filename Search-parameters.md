@@ -45,7 +45,7 @@ contractTo=dd-MMM-yyyy
 	 	 
 * Contract search (Standing Offer Notice)	
  * ?event=api.contract.search&type=sonEvent	 
-  * keyword=keywordORaward.id  
+   * keyword=keywordORaward.id  
 publishFrom=dd-MMM-yyyy  
 publishTo=dd-MMM-yyyy  
 .  
@@ -59,16 +59,17 @@ standingOfferTo=dd-MMM-yyyy
 category=integer,category=integer  
 piggyback=0|1  
 	 	 
- * Individual Planned Procurement view	
-  * ?event=api.planning.view	
-plannedProcurementUUID=[UUID]
+* Individual Planned Procurement view	
+ * ?event=api.planning.view
+   * plannedProcurementUUID=[UUID]
  
- * Individual tender view (Request For Tender and Scheme)	
+* Individual tender view (Request For Tender and Scheme)	
   * ?event=api.tender.view	
-   * RFTUUID=[UUID]
- * Individual contract view (Contract Notice and Standing Offer Notice)	
-  * ?event=api.contract.view	
-   * CNUUID=[UUID]
+    * RFTUUID=[UUID]
+
+* Individual contract view (Contract Notice and Standing Offer Notice)	
+ * ?event=api.contract.view
+   * CNUUID=[UUID]  
 _or_  
 SONUUID=[UUID]
 	 	 
