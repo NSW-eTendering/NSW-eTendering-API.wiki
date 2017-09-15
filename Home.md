@@ -57,6 +57,7 @@ The API is available through a number of URLs:
         &submit=Search
         
 Individual object views are available by passing the UUID of an object discovered using the search.
+
     Individual Planned Procurement view
         ?event=public.api.planning.view
         &PlannedProcurementUUID=6C713846-F502-9A2E-DAEAF329346BA226
