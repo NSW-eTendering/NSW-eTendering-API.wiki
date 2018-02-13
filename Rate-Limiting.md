@@ -1,1 +1,2 @@
 Requests are automatically limited by IP address.  If too many requests are received in a short period of time, that IP will for a short time receive a "You have made too many requests" message.  This time may change without notice based on system load.
+As a guide, one request per second would be considered reasonable - but we recommend that API users code to expect a "you have been blocked" response occasionally, and retry that request after a short wait.
