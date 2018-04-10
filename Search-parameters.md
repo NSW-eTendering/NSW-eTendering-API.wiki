@@ -44,7 +44,7 @@ contractFrom=dd-MMM-yyyy
 contractTo=dd-MMM-yyyy  
 	 	 
 * Contract search (Standing Offer Notice)	
- * ?event=api.contract.search&type=sonEvent	 
+ * ?event=api.standingoffer.search&type=sonEvent	 
    * keyword=keywordORaward.id  
 publishFrom=dd-MMM-yyyy  
 publishTo=dd-MMM-yyyy  
