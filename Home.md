@@ -1,6 +1,7 @@
 This wiki will describe the NSW eTendering API, it's use, parameters, and associated codelists and upstream dependencies.
 
-Requests to the API are made using the same parameters as are used in the [eTendering advanced search](http://etr-aws.gruden.com/?event=public.advancedsearch.home).  
+Requests to the search API are made using the same parameters as are used in the [eTendering advanced search](http://etr-aws.gruden.com/?event=public.advancedsearch.home). Full details for individual records are available from the view API, using a recordUUID discovered through the search.
+
 The API is available through a number of URLs:
         
     Tender search (Request For Tender and Scheme)
