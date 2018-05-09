@@ -25,6 +25,7 @@ tenderTypeUUID=[UUID]
 .  
 category=integer,category=integer  
 location=[UUID],location=[UUID]  
+startrow=[int}
 	 	 
 * Contract search (Contract Notice)	
  * ?event=public.api.contract.search&type=cnEvent	
@@ -41,7 +42,8 @@ supplierABN=12345678901
 RFTID=tender.id  
 category=integer,category=integer  
 contractFrom=dd-MMM-yyyy  
-contractTo=dd-MMM-yyyy  
+contractTo=dd-MMM-yyyy  ]  
+startrow=[int}
 	 	 
 * Contract search (Standing Offer Notice)	
  * ?event=public.api.standingoffer.search&type=sonEvent	 
@@ -57,7 +59,8 @@ RFTID=tender.id
 standingOfferFrom=dd-MMM-yyyy  
 standingOfferTo=dd-MMM-yyyy  
 category=integer,category=integer  
-piggyback=0|1  
+piggyback=0|1  ]  
+startrow=[int}
 	 	 
 * Individual Planned Procurement view	
  * ?event=public.api.planning.view
