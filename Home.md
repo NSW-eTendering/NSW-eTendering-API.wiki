@@ -1,6 +1,6 @@
 This wiki will describe the NSW eTendering API, it's use, parameters, and associated codelists and upstream dependencies.
 
-Requests to the search API are made using the same parameters as are used in the [eTendering advanced search](http://etr-aws.gruden.com/?event=public.advancedsearch.home), and return the same limited set of fields. All fields for individual records are available from the view API, using a recordUUID discovered through the search.
+Requests to the search API are made using the same parameters as are used in the [eTendering advanced search](https://tenders.nsw.gov.au/?event=public.advancedsearch.homee), and return the same limited set of fields. All fields for individual records are available from the view API, using a recordUUID discovered through the search.
 
 The API is available through a number of URLs:
         
@@ -16,6 +16,8 @@ The API is available through a number of URLs:
         &closeTo=dd-MMM-yyyy
         &tenderTypeUUID=[tendertypeUUID]
         &location=[locationUUID]
+        &startRow=[int]
+        &submit=Search
         
     Contract search (Contract Notice)
         ?event=public.api.contract.search&type=cnEvent
@@ -34,6 +36,7 @@ The API is available through a number of URLs:
         &RFTID=[a specific RFT ID]
         &contractFrom=dd-MMM-yyyy
         &contractTo=dd-MMM-yyyy
+        &startRow=[int]
         &submit=Search
 
     Planned Procurement search
@@ -55,6 +58,7 @@ The API is available through a number of URLs:
         &RFTID=[a specific RFT ID]
         &contractFrom=dd-MMM-yyyy
         &contractTo=dd-MMM-yyyy
+        &startRow=[int]
         &submit=Search
         
 Individual object views are available by passing the UUID of an object discovered using the search.
