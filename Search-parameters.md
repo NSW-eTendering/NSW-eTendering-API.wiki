@@ -3,7 +3,7 @@
    * **Parameters**
 
 * Planned Procurement search
- * ?event=api.planning.search
+ * ?event=public.api.planning.search
    * agencyUUID=[UUID]  
 departmentUUID=[UUID]  
 keyword=keywordORtender.id  
@@ -12,7 +12,7 @@ modifiedTo=dd-MMM-yyyy
 AgencyRef=tender.id  
 category=integer,category=integer  
 * Tender search (Request For Tender and Scheme)	
- * ?event=api.tender.search	
+ * ?event=public.api.tender.search	
    * rftType=proposed|published|closed|archived  
 agencyUUID=[UUID]   
 departmentUUID=[UUID]  
@@ -27,7 +27,7 @@ category=integer,category=integer
 location=[UUID],location=[UUID]  
 	 	 
 * Contract search (Contract Notice)	
- * ?event=api.contract.search&type=cnEvent	
+ * ?event=public.api.contract.search&type=cnEvent	
    * keyword=keywordORaward.id  
 publishFrom=dd-MMM-yyyy  
 publishTo=dd-MMM-yyyy
@@ -44,7 +44,7 @@ contractFrom=dd-MMM-yyyy
 contractTo=dd-MMM-yyyy  
 	 	 
 * Contract search (Standing Offer Notice)	
- * ?event=api.standingoffer.search&type=sonEvent	 
+ * ?event=public.api.standingoffer.search&type=sonEvent	 
    * keyword=keywordORaward.id  
 publishFrom=dd-MMM-yyyy  
 publishTo=dd-MMM-yyyy  
@@ -60,15 +60,15 @@ category=integer,category=integer
 piggyback=0|1  
 	 	 
 * Individual Planned Procurement view	
- * ?event=api.planning.view
+ * ?event=public.api.planning.view
    * plannedProcurementUUID=[UUID]
  
 * Individual tender view (Request For Tender and Scheme)	
-  * ?event=api.tender.view	
+  * ?event=public.api.tender.view	
     * RFTUUID=[UUID]
 
 * Individual contract view (Contract Notice and Standing Offer Notice)	
- * ?event=api.contract.view
+ * ?event=public.api.contract.view
    * CNUUID=[UUID]  
 _or_  
 SONUUID=[UUID]
