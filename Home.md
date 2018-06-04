@@ -39,6 +39,7 @@ The API is available through a number of URLs:
         &contractFrom=dd-MMM-yyyy
         &contractTo=dd-MMM-yyyy
         &startRow=[int]
+        &modifiedFrom=dd-MMM-yyyy
         &submit=Search
 
     Planned Procurement search
@@ -61,6 +62,7 @@ The API is available through a number of URLs:
         &contractFrom=dd-MMM-yyyy
         &contractTo=dd-MMM-yyyy
         &startRow=[int]
+        &modifiedFrom=dd-MMM-yyyy
         &submit=Search
         
 Individual object views are available by passing the UUID of an object discovered using the search.
