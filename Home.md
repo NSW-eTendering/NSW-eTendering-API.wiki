@@ -18,6 +18,7 @@ The API is available through a number of URLs:
         &tenderTypeUUID=[tendertypeUUID]
         &location=[locationUUID]
         &startRow=[int]
+        &modifiedFrom=dd-MMM-yyyy
         &submit=Search
         
     Contract search (Contract Notice)
