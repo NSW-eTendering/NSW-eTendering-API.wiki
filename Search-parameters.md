@@ -32,6 +32,7 @@ startrow=[int}
    * keyword=keywordORaward.id  
 publishFrom=dd-MMM-yyyy  
 publishTo=dd-MMM-yyyy
+modifiedFrom=dd-MMM-yyyy  
 .  
 agencyUUID=[UUID]  
 departmentUUID=[UUID]  
@@ -50,6 +51,7 @@ startrow=[int}
    * keyword=keywordORaward.id  
 publishFrom=dd-MMM-yyyy  
 publishTo=dd-MMM-yyyy  
+modifiedFrom=dd-MMM-yyyy  
 .  
 agencyUUID=[UUID]  
 departmentUUID=[UUID]  
